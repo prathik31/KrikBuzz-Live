@@ -1,0 +1,44 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, "Segoe UI", Roboto, ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+
+  --color-app: #09111d;
+  --color-surface: #101c2a;
+  --color-surface-raised: #142234;
+  --color-border: #223143;
+  --color-emerald: #20c99b;
+  --color-text: #eaf1f4;
+  --color-muted: #8d9aaa;
+  --color-wicket: #f06c73;
+  --color-gold: #e4c36b;
+
+  background: var(--color-app);
+  color: var(--color-text);
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--color-app);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-app);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgb(32 201 155 / 25%);
+  color: #f5fffb;
+}
